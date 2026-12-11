@@ -110,12 +110,20 @@ def test_a_second_run_keeps_sequence_and_issued_a_change_raises_it(
 
 
 def test_the_manifest_tool_refuses(
-    tmp_path: Path, capsys: pytest.CaptureFixture[str]
+    tmp_path: Path,
+    capsys: pytest.CaptureFixture[str],
+    monkeypatch: pytest.MonkeyPatch,
 ) -> None:
+    # GitHub sets GITHUB_REPOSITORY in every run; without it the repository is unknown.
+    monkeypatch.delenv("GITHUB_REPOSITORY", raising=False)
     make_public(tmp_path)
     base = ["--root", str(tmp_path)]
     assert build_manifest.main(base) == 1
     assert capsys.readouterr().out.strip() == "repository_unknown"
+    monkeypatch.setenv("GITHUB_REPOSITORY", REPOSITORY)
+    assert build_manifest.main(base) == 1
+    assert capsys.readouterr().out.strip() == "manifest_missing"
+    monkeypatch.delenv("GITHUB_REPOSITORY")
     assert build_manifest.main([*base, "--repository", REPOSITORY]) == 1
     assert capsys.readouterr().out.strip() == "manifest_missing"
     first(tmp_path)
