@@ -1,0 +1,104 @@
+format = 2
+repository = "paulsprojectside/autark-lists"
+sequence = 1
+issued = "2026-12-11T11:36:44Z"
+
+[[list]]
+id = "merchants"
+schema = 1
+version = "2026-11-27"
+
+[[list.file]]
+path = "merchants/merchants.csv"
+sha256 = "347aab362d1abfeefbda2b3f59890e5649f1bee965b5793af64651ef86240a16"
+bytes = 314624
+
+[[list.file]]
+path = "merchants/merchants.toml"
+sha256 = "b9dd0e32686307f23655e694e7ce6cc46bd75b78f041ca43e2689d7b47b74fb6"
+bytes = 137
+
+[[list]]
+id = "models"
+schema = 1
+version = "2026-12-11"
+
+[[list.file]]
+path = "models/models.toml"
+sha256 = "2379610cf8384938f64a24fcde6c41e1af5b9c8744d839b38bae7ebcdd3edd2e"
+bytes = 467
+
+[[list]]
+id = "mcc"
+schema = 1
+version = "2026-12-11"
+
+[[list.file]]
+path = "codes/mcc.csv"
+sha256 = "8f2583bb22c84b04507f6730389d85ee9f239db9b0fbc32b7cd74ba88e303932"
+bytes = 912
+
+[[list]]
+id = "bank_codes"
+schema = 1
+version = "2026-12-11"
+
+[[list.file]]
+path = "codes/iso20022.csv"
+sha256 = "1fe1012ce3694214d616f4ee83746c592ba6836754f49c4b509cc01e17dde1b1"
+bytes = 760
+
+[[list]]
+id = "countries"
+schema = 1
+version = "2026-12-11"
+
+[[list.file]]
+path = "codes/countries.csv"
+sha256 = "a80b1e9795012fb0af57fa62679e66ae4441bc3b13a79e84a4839435046f799c"
+bytes = 6852
+
+[[list]]
+id = "rates"
+schema = 1
+version = "2026-12-11"
+
+[[list.file]]
+path = "fx/index.csv"
+sha256 = "83072a87137df4ad8fc0c3c8913eca1af538f56ec4b56121c22877b2a555a032"
+bytes = 3976
+
+[[list.file]]
+path = "fx/recent.csv"
+sha256 = "91cc0b04388756568f2ef951612cf0780c3da18f90fd9ab2bad678a8e38cf8d2"
+bytes = 21880
+
+[[list]]
+id = "rates_history"
+schema = 1
+version = "2026-12-11"
+
+[[list.file]]
+path = "fx/ecb_rates.csv"
+sha256 = "e78ccd32f530bfd6d40a8035eb4a988861cc71828cadce6282100e3027983a15"
+bytes = 4753094
+
+[[list]]
+id = "templates"
+schema = 1
+version = "2026-12-11"
+
+[[list.file]]
+path = "templates/catalog.json"
+sha256 = "6250d7f0d5da800f585743a708e415ca810d7a60120506479192322ea8604bf2"
+bytes = 80
+
+[[list]]
+id = "application"
+schema = 1
+version = "2026-12-11"
+
+[[list.file]]
+path = "release/latest.toml"
+sha256 = "c7f02077f52e984c56f00f1897f49a06faedd9301d573fe61217cdf3d308c0b3"
+bytes = 50
