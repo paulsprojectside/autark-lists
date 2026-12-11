@@ -38,7 +38,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.14"
-      - run: pip install --require-hashes --only-binary :all: -r requirements.txt
+      - run: "pip install --require-hashes --only-binary :all: -r requirements.txt"
       - run: python tools/fetch_ecb.py
       - run: python tools/build_views.py
       - name: Build the manifest
