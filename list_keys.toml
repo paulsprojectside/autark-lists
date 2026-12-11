@@ -1,0 +1,8 @@
+# The public keys that sign the shared lists (spec 0162, AC-7). Zero, one or two [[key]]
+# entries with id, public (base64 of 32 bytes) and added (day). Until the author's key is
+# entered at gate 3 this file holds no key: every look ends with `no_list_keys`.
+
+[[key]]
+id = "1c1e529ba8ac587e"
+public = "19L0o818tDCB46ahCc/q3QVMVji9cubkUvXDquQXazY="
+added = "2026-12-11"

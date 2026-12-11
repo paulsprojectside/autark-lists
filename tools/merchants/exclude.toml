@@ -1,0 +1,31 @@
+# Brands and tags that are never taken (spec 0112): they sell across categories.
+# Brands are matched on their lower case name_key; tags on key=value.
+tags = [
+  "shop=department_store", "shop=general", "shop=variety_store", "shop=wholesale",
+  "shop=mall", "shop=kiosk", "shop=bakery", "shop=butcher", "shop=mobile_phone",
+  "amenity=bank", "amenity=bureau_de_change", "amenity=money_transfer",
+  "amenity=payment_centre", "office=insurance", "amenity=bar", "amenity=pub",
+]
+brands = [
+  # hypermarkets that also sell fuel, clothes, electronics
+  "kaufland", "real", "e center", "marktkauf", "globus", "famila", "v markt", "hit",
+  "selgros", "metro", "walmart", "costco", "carrefour", "auchan", "tesco",
+  # department stores, marketplaces, discounters with mixed ranges
+  "amazon", "ebay", "otto", "zalando", "galeria", "galeria kaufhof", "karstadt", "mueller",
+  "müller", "woolworth", "tedi", "action", "kik", "pepco", "rewe center", "ikea", "tchibo",
+  # payment services, banks, post
+  "paypal", "klarna", "sumup", "zettle", "deutsche post", "dhl", "sparkasse",
+  "volksbank", "raiffeisenbank", "commerzbank", "deutsche bank", "postbank", "ing",
+  # freight and museum railways found by the Wikidata groups (D-293)
+  "kombiverkehr", "dampfbahn fränkische schweiz", "kasseler dampfbahn", "mansfelder bergwerksbahn",
+  "wismut werkbahn", "eisenbahn bau und betriebsgesellschaft pressnitztalbahn",
+  # wrong mapping of the Wikidata group (D-293)
+  "mdr", "mydirtyhobby",
+]
+
+# Whole families of brands, matched on the start of a name key (L2: one payee, many services).
+brand_prefixes = ["apple", "google"]
+
+# Rows not from the name suggestion index whose name matches are not payees of a private person:
+# infrastructure, freight, nuclear waste, adult sites (D-292 point 9, adult content is excluded).
+drop_name_regex = "infrastruk|infrago|regio ?infra|netzservice|schienennetz|(^|\\W)netz$|nuklear|cargo|fracht|g[üu]ter(verkehr|bahn)|dirtyhobby|porn|erotic|(^|\\W)sex|xxx|fetish|(^|\\W)mdr(\\W|$)"

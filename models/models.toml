@@ -1,0 +1,11 @@
+format = 1
+# Best first. The first entry that fits this Mac is the recommended one.
+[[model]]
+name = "Qwen3.5 9B (Q4_K_M)"
+file_name = "Qwen_Qwen3.5-9B-Q4_K_M.gguf"
+size = 6169341984
+address = "https://huggingface.co/bartowski/Qwen_Qwen3.5-9B-GGUF/resolve/182be2fd6c7bc44887d88a91cb03ff009cc9f549/Qwen_Qwen3.5-9B-Q4_K_M.gguf"
+license = "Apache-2.0"
+parameters = "9B"
+quantization = "Q4_K_M"
+sha256 = "d784ce9eda1a5a7b51e8f705a9e6310844bf4f173654d115823c775fdea56d43"

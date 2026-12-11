@@ -1,0 +1,28 @@
+Data of the merchant list (catalog/merchants.csv), spec 0112.
+
+The list holds public brand names, their Wikidata identifiers and, where Wikidata names one, the
+parent organization, the LEI and the legal name. It is built from these sources:
+
+Name suggestion index (name-suggestion-index contributors), BSD 3-Clause. Brand names, spellings and
+OpenStreetMap tags of brands. Copyright 2026, name-suggestion-index contributors. Redistribution and
+use in source and binary forms, with or without modification, are permitted provided that the
+following conditions are met: redistributions must retain the copyright notice, this list of
+conditions and the following disclaimer; redistributions in binary form must reproduce them in the
+documentation; the names of the copyright holder and contributors may not be used to endorse or
+promote products derived from this software without specific prior written permission. THIS SOFTWARE
+IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES
+ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT,
+INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES.
+Source: https://github.com/osmlab/name-suggestion-index
+
+Wikidata, CC0 1.0 (public domain dedication). Brand identifiers, parent organizations and LEIs.
+Source: https://www.wikidata.org
+
+GLEIF Golden Copy and LEI records, CC0 1.0 (public domain dedication). Legal names of entities.
+Source: https://www.gleif.org
+
+No data of OpenStreetMap itself, of OffeneRegister, of the Bundesbank bank code file or of the
+WZ 2008 classification is part of the list. The licenses read on 2026-11-27 are in
+scripts/merchant_list/SOURCES.md.
+
+Rows the project added itself (its own list and accepted contributions) are released under CC0 1.0.

@@ -1,0 +1,74 @@
+# Groups of companies without a shop, found through public Wikidata queries (D-293, spec 0112 AC-4).
+# `category` is a key of catalog 3 that takes bookings. `classes` are Wikidata classes (the query follows
+# subclasses). `scope` is "de" (the item names Germany: country, origin or headquarters) or
+# "de_or_dewiki" (Germany, or an article in the German Wikipedia). `name_regex` (case insensitive, on the
+# German or English label) keeps only the items that match, `drop_regex` removes the items that match.
+# `search` terms feed the Wikidata search, restricted to items with country Germany.
+
+[[group]]
+name = "health_insurers"
+category = "health_insurance"
+scope = "de"
+classes = ["Q563787", "Q835141", "Q1664256", "Q48753320"]
+search = ["Krankenkasse", "BKK", "AOK", "Innungskrankenkasse", "Ersatzkasse"]
+name_regex = "krankenkasse|(^|\\W)aok(\\W|$)|(^|\\W)bkk(\\W|$)|(^|\\W)ikk(\\W|$)|barmer|techniker|^tk$|kkh|(^|\\W)dak(\\W|$)|knappschaft|(^|\\W)sbk(\\W|$)|(^|\\W)hkk(\\W|$)|viactiv|pronova|mhplus|ersatzkasse|^bkk"
+drop_regex = "versicherung\\b.*privat|private|lebensversicherung|haftpflicht|allianz|debeka|signal iduna|ergo|axa|hallesche|barmenia|dkv|huk"
+only_if_class_or_search = true
+
+[[group]]
+name = "municipal_utilities"
+category = "utilities"
+scope = "de"
+classes = ["Q2326317", "Q26897700", "Q1326624", "Q15991216", "Q131926253"]
+search = ["Stadtwerke", "Gemeindewerke", "Energieversorgung", "Elektrizitätswerk", "Energiewerke", "Stromversorgung", "Gasversorgung", "Stadtwerk", "Überlandwerk", "Energieversorger"]
+search_classes = ["Q2326317", "Q1341478", "Q4830453", "Q6881511", "Q1780371", "Q783794", "Q1951366", "Q26897700", "Q1326624", "Q15991216", "Q131926253", "Q891723"]
+name_regex = "stadtwerk|gemeindewerk|energieversorgung|elektrizit|stromversorgung|gasversorgung|energiewerk|überlandwerk|energie|strom|gas\\b|elektrizitätswerk|^ew[a-z ]|swb|ewe\\b|e\\.on|eon\\b|rwe\\b|enbw|vattenfall|naturstrom|lichtblick|yello|eprimo|octopus"
+drop_regex = "bäder|bad\\b|verkehr|straßenbahn|netz\\b|netze\\b|netzgesellschaft|kraftwerk|windpark|solarpark|speicher|pipeline|übertragung|stiftung|verein|club|museum|team|fc |sv |tv |stadion|schwimm|kirche|theater|archiv"
+
+[[group]]
+name = "transport_companies"
+category = "public_transport"
+scope = "de"
+classes = ["Q740752"]
+name_regex = "verkehr|bahn|(^|\\W)bus(se)?(\\W|$)|hochbahn|(^|\\W)vag(\\W|$)|nahverkehr|vbb|vrr|mvg|bvg|hvv|rmv|kvb"
+drop_regex = "logistik|spedition|schenker|cargo|güter|fracht|luftverkehr|flug|hafen|schifffahrt|reederei|taxi|museum|verein|stiftung|club|stadion|fahrzeug|bahnhof|bahnstrecke|bahnlinie|straßenbahn(netz|linie)|tunnel|brücke|landesbetrieb|zweckverband|kleinbahn|–|reisekomfort|bahntouristik|eisenbahnnetzwerk|industriebahn|projekt|verkehrsbau|management|dampfeisenbahn|eisenbahn-?gesellschaft|-gesellschaft|eisenbahnbetriebs|\\bservice\\b"
+
+[[group]]
+name = "rail_and_transit"
+category = "public_transport"
+scope = "de"
+classes = ["Q17377208", "Q249556"]
+drop_regex = "cargo|güter|freight|logistik|museum|heritage|preserved|tourist|miniature|verein|stiftung|club|stadion|tunnel|brücke|bahnhof|straßenbahn(netz|linie)|kleinbahn|–|-gesellschaft|eisenbahngesellschaft|strandbahn|küstenschutz|landesbetrieb|zweckverband"
+
+[[group]]
+name = "transit_districts"
+category = "public_transport"
+scope = "de"
+classes = ["Q7835189", "Q1358919"]
+drop_regex = "verein|stiftung|club|stadion|museum|zweckverband|landkreis|landratsamt|paddel|pedal|ticket|tarif$"
+
+[[group]]
+name = "online_shops"
+category = "other_shopping"
+scope = "de"
+classes = ["Q4382945", "Q425779"]
+drop_regex = "auktion|app store|(^|\\W)store$|market|marktplatz|steam|humble|cydia|satellaview|discover|rhapsody|kopierpapier|ticket|shopee|tokopedia|bandcamp|ebay|amazon|etsy|kleinanzeigen|idealo|check24"
+
+[[group]]
+name = "online_pharmacies"
+category = "health_wellness"
+scope = "de_or_dewiki"
+classes = ["Q3081320"]
+
+[[group]]
+name = "telecom"
+category = "internet_phone"
+scope = "de"
+classes = ["Q1941618", "Q1058891", "Q6887204"]
+
+[[group]]
+name = "streaming"
+category = "leisure_sports_hobbies"
+scope = "de_or_dewiki"
+classes = ["Q63241860", "Q723685", "Q15590336"]
+drop_regex = "bonga|stripchat|visit-x|jasmin|camsoda|chaturbate|(^|\\W)cam(s)?(\\W|$)|xxx|porn|sex|erotic|(^|\\W)kick$|rumble|odysee|dlive|bilibili|acfun|(^|\\W)vk$"

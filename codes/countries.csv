@@ -1,0 +1,250 @@
+country,region,name
+AD,europe,Andorra
+AE,middle_east_africa,United Arab Emirates
+AF,asia_pacific,Afghanistan
+AG,latin_america,Antigua and Barbuda
+AI,latin_america,Anguilla
+AL,europe,Albania
+AM,europe,Armenia
+AO,middle_east_africa,Angola
+AQ,other,Antarctica
+AR,latin_america,Argentina
+AS,asia_pacific,American Samoa
+AT,europe,Austria
+AU,asia_pacific,Australia
+AW,latin_america,Aruba
+AX,europe,Aland Islands
+AZ,europe,Azerbaijan
+BA,europe,Bosnia and Herzegovina
+BB,latin_america,Barbados
+BD,asia_pacific,Bangladesh
+BE,europe,Belgium
+BF,middle_east_africa,Burkina Faso
+BG,europe,Bulgaria
+BH,middle_east_africa,Bahrain
+BI,middle_east_africa,Burundi
+BJ,middle_east_africa,Benin
+BL,latin_america,Saint Barthelemy
+BM,north_america,Bermuda
+BN,asia_pacific,Brunei
+BO,latin_america,Bolivia
+BQ,latin_america,Bonaire Sint Eustatius and Saba
+BR,latin_america,Brazil
+BS,latin_america,Bahamas
+BT,asia_pacific,Bhutan
+BV,other,Bouvet Island
+BW,middle_east_africa,Botswana
+BY,europe,Belarus
+BZ,latin_america,Belize
+CA,north_america,Canada
+CC,asia_pacific,Cocos (Keeling) Islands
+CD,middle_east_africa,Democratic Republic of the Congo
+CF,middle_east_africa,Central African Republic
+CG,middle_east_africa,Congo
+CH,switzerland,Switzerland
+CI,middle_east_africa,Cote d'Ivoire
+CK,asia_pacific,Cook Islands
+CL,latin_america,Chile
+CM,middle_east_africa,Cameroon
+CN,china,China
+CO,latin_america,Colombia
+CR,latin_america,Costa Rica
+CU,latin_america,Cuba
+CV,middle_east_africa,Cabo Verde
+CW,latin_america,Curacao
+CX,asia_pacific,Christmas Island
+CY,europe,Cyprus
+CZ,europe,Czechia
+DE,germany,Germany
+DJ,middle_east_africa,Djibouti
+DK,europe,Denmark
+DM,latin_america,Dominica
+DO,latin_america,Dominican Republic
+DZ,middle_east_africa,Algeria
+EC,latin_america,Ecuador
+EE,europe,Estonia
+EG,middle_east_africa,Egypt
+EH,middle_east_africa,Western Sahara
+ER,middle_east_africa,Eritrea
+ES,europe,Spain
+ET,middle_east_africa,Ethiopia
+FI,europe,Finland
+FJ,asia_pacific,Fiji
+FK,latin_america,Falkland Islands
+FM,asia_pacific,Micronesia
+FO,europe,Faroe Islands
+FR,europe,France
+GA,middle_east_africa,Gabon
+GB,united_kingdom,United Kingdom
+GD,latin_america,Grenada
+GE,europe,Georgia
+GF,latin_america,French Guiana
+GG,europe,Guernsey
+GH,middle_east_africa,Ghana
+GI,europe,Gibraltar
+GL,north_america,Greenland
+GM,middle_east_africa,Gambia
+GN,middle_east_africa,Guinea
+GP,latin_america,Guadeloupe
+GQ,middle_east_africa,Equatorial Guinea
+GR,europe,Greece
+GS,other,South Georgia and the South Sandwich Islands
+GT,latin_america,Guatemala
+GU,asia_pacific,Guam
+GW,middle_east_africa,Guinea-Bissau
+GY,latin_america,Guyana
+HK,asia_pacific,Hong Kong
+HM,other,Heard Island and McDonald Islands
+HN,latin_america,Honduras
+HR,europe,Croatia
+HT,latin_america,Haiti
+HU,europe,Hungary
+ID,asia_pacific,Indonesia
+IE,europe,Ireland
+IL,middle_east_africa,Israel
+IM,europe,Isle of Man
+IN,asia_pacific,India
+IO,other,British Indian Ocean Territory
+IQ,middle_east_africa,Iraq
+IR,middle_east_africa,Iran
+IS,europe,Iceland
+IT,europe,Italy
+JE,europe,Jersey
+JM,latin_america,Jamaica
+JO,middle_east_africa,Jordan
+JP,japan,Japan
+KE,middle_east_africa,Kenya
+KG,asia_pacific,Kyrgyzstan
+KH,asia_pacific,Cambodia
+KI,asia_pacific,Kiribati
+KM,middle_east_africa,Comoros
+KN,latin_america,Saint Kitts and Nevis
+KP,asia_pacific,North Korea
+KR,asia_pacific,South Korea
+KW,middle_east_africa,Kuwait
+KY,latin_america,Cayman Islands
+KZ,asia_pacific,Kazakhstan
+LA,asia_pacific,Laos
+LB,middle_east_africa,Lebanon
+LC,latin_america,Saint Lucia
+LI,europe,Liechtenstein
+LK,asia_pacific,Sri Lanka
+LR,middle_east_africa,Liberia
+LS,middle_east_africa,Lesotho
+LT,europe,Lithuania
+LU,europe,Luxembourg
+LV,europe,Latvia
+LY,middle_east_africa,Libya
+MA,middle_east_africa,Morocco
+MC,europe,Monaco
+MD,europe,Moldova
+ME,europe,Montenegro
+MF,latin_america,Saint Martin (French part)
+MG,middle_east_africa,Madagascar
+MH,asia_pacific,Marshall Islands
+MK,europe,North Macedonia
+ML,middle_east_africa,Mali
+MM,asia_pacific,Myanmar
+MN,asia_pacific,Mongolia
+MO,asia_pacific,Macao
+MP,asia_pacific,Northern Mariana Islands
+MQ,latin_america,Martinique
+MR,middle_east_africa,Mauritania
+MS,latin_america,Montserrat
+MT,europe,Malta
+MU,middle_east_africa,Mauritius
+MV,asia_pacific,Maldives
+MW,middle_east_africa,Malawi
+MX,latin_america,Mexico
+MY,asia_pacific,Malaysia
+MZ,middle_east_africa,Mozambique
+NA,middle_east_africa,Namibia
+NC,asia_pacific,New Caledonia
+NE,middle_east_africa,Niger
+NF,asia_pacific,Norfolk Island
+NG,middle_east_africa,Nigeria
+NI,latin_america,Nicaragua
+NL,europe,Netherlands
+NO,europe,Norway
+NP,asia_pacific,Nepal
+NR,asia_pacific,Nauru
+NU,asia_pacific,Niue
+NZ,asia_pacific,New Zealand
+OM,middle_east_africa,Oman
+PA,latin_america,Panama
+PE,latin_america,Peru
+PF,asia_pacific,French Polynesia
+PG,asia_pacific,Papua New Guinea
+PH,asia_pacific,Philippines
+PK,asia_pacific,Pakistan
+PL,europe,Poland
+PM,north_america,Saint Pierre and Miquelon
+PN,asia_pacific,Pitcairn
+PR,latin_america,Puerto Rico
+PS,middle_east_africa,Palestine
+PT,europe,Portugal
+PW,asia_pacific,Palau
+PY,latin_america,Paraguay
+QA,middle_east_africa,Qatar
+RE,middle_east_africa,Reunion
+RO,europe,Romania
+RS,europe,Serbia
+RU,europe,Russia
+RW,middle_east_africa,Rwanda
+SA,middle_east_africa,Saudi Arabia
+SB,asia_pacific,Solomon Islands
+SC,middle_east_africa,Seychelles
+SD,middle_east_africa,Sudan
+SE,europe,Sweden
+SG,asia_pacific,Singapore
+SH,middle_east_africa,Saint Helena Ascension and Tristan da Cunha
+SI,europe,Slovenia
+SJ,europe,Svalbard and Jan Mayen
+SK,europe,Slovakia
+SL,middle_east_africa,Sierra Leone
+SM,europe,San Marino
+SN,middle_east_africa,Senegal
+SO,middle_east_africa,Somalia
+SR,latin_america,Suriname
+SS,middle_east_africa,South Sudan
+ST,middle_east_africa,Sao Tome and Principe
+SV,latin_america,El Salvador
+SX,latin_america,Sint Maarten (Dutch part)
+SY,middle_east_africa,Syria
+SZ,middle_east_africa,Eswatini
+TC,latin_america,Turks and Caicos Islands
+TD,middle_east_africa,Chad
+TF,other,French Southern Territories
+TG,middle_east_africa,Togo
+TH,asia_pacific,Thailand
+TJ,asia_pacific,Tajikistan
+TK,asia_pacific,Tokelau
+TL,asia_pacific,Timor-Leste
+TM,asia_pacific,Turkmenistan
+TN,middle_east_africa,Tunisia
+TO,asia_pacific,Tonga
+TR,europe,Turkey
+TT,latin_america,Trinidad and Tobago
+TV,asia_pacific,Tuvalu
+TW,asia_pacific,Taiwan
+TZ,middle_east_africa,Tanzania
+UA,europe,Ukraine
+UG,middle_east_africa,Uganda
+UM,other,United States Minor Outlying Islands
+US,united_states,United States
+UY,latin_america,Uruguay
+UZ,asia_pacific,Uzbekistan
+VA,europe,Holy See
+VC,latin_america,Saint Vincent and the Grenadines
+VE,latin_america,Venezuela
+VG,latin_america,British Virgin Islands
+VI,latin_america,US Virgin Islands
+VN,asia_pacific,Viet Nam
+VU,asia_pacific,Vanuatu
+WF,asia_pacific,Wallis and Futuna
+WS,asia_pacific,Samoa
+YE,middle_east_africa,Yemen
+YT,middle_east_africa,Mayotte
+ZA,middle_east_africa,South Africa
+ZM,middle_east_africa,Zambia
+ZW,middle_east_africa,Zimbabwe

@@ -1,0 +1,15 @@
+scheme,code,direction,category_key,note
+btc,PMNT/CCRD/CWDL,debit,cash,Cash withdrawal with a card
+iso_purpose,BENE,credit,pension_benefits,Unemployment or other benefit payment
+iso_purpose,CBFF,debit,investments_savings,Capital building payment
+iso_purpose,CHAR,debit,donations,Charity payment
+iso_purpose,ELEC,debit,utilities,Electricity bill
+iso_purpose,GASB,debit,utilities,Gas bill
+iso_purpose,PENS,credit,pension_benefits,Pension payment
+iso_purpose,PHON,debit,internet_phone,Telephone bill
+iso_purpose,RENT,debit,rent,Rent paid
+iso_purpose,RENT,credit,rental_income,Rent received
+iso_purpose,SALA,credit,salary,Salary payment
+iso_purpose,TAXS,debit,taxes,Tax payment
+iso_purpose,TAXS,credit,refunds,Tax refund
+iso_purpose,WTER,debit,utilities,Water bill

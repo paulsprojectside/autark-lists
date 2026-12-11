@@ -1,0 +1,213 @@
+# Hand list of unambiguous brands (spec 0112, lead decision L2). Source `own`: no outside data, the
+# names are public brand names written here by hand. Each pattern is a whole word form of
+# `name_key` (a digit pattern such as 1und1 is allowed), three characters or more. Only keys of
+# catalog 3 that take bookings (domain/catalog3). Insurers stay out (their trade is ambiguous), and so
+# do Apple and Google (one payee, many services). A pattern of this file wins over the same
+# pattern of the generated rows (build.py drops the other one and counts it).
+
+[[merchant]]
+name = "Deutsche Bahn"
+patterns = ["deutsche bahn", "db vertrieb", "db regio", "db fernverkehr"]
+category = "public_transport"
+
+[[merchant]]
+name = "FlixBus"
+patterns = ["flixbus", "flixtrain"]
+category = "public_transport"
+
+[[merchant]]
+name = "OeBB"
+patterns = ["oebb", "trenitalia"]
+category = "public_transport"
+
+[[merchant]]
+name = "BVG"
+patterns = ["bvg", "berliner verkehrsbetriebe"]
+category = "public_transport"
+
+[[merchant]]
+name = "MVG"
+patterns = ["mvg", "mvv"]
+category = "public_transport"
+
+[[merchant]]
+name = "HVV"
+patterns = ["hvv", "hamburger hochbahn"]
+category = "public_transport"
+
+[[merchant]]
+name = "KVB"
+patterns = ["kvb"]
+category = "public_transport"
+
+[[merchant]]
+name = "VRR"
+patterns = ["vrr", "rheinbahn"]
+category = "public_transport"
+
+[[merchant]]
+name = "RMV"
+patterns = ["rmv"]
+category = "public_transport"
+
+[[merchant]]
+name = "VVS"
+patterns = ["vvs"]
+category = "public_transport"
+
+[[merchant]]
+name = "VBB"
+patterns = ["vbb"]
+category = "public_transport"
+
+[[merchant]]
+name = "VGN"
+patterns = ["vgn"]
+category = "public_transport"
+
+[[merchant]]
+name = "KVV"
+patterns = ["kvv"]
+category = "public_transport"
+
+[[merchant]]
+name = "RNV"
+patterns = ["rnv"]
+category = "public_transport"
+
+[[merchant]]
+name = "BSAG"
+patterns = ["bsag"]
+category = "public_transport"
+
+[[merchant]]
+name = "Uestra"
+patterns = ["uestra"]
+category = "public_transport"
+
+[[merchant]]
+name = "Bogestra"
+patterns = ["bogestra"]
+category = "public_transport"
+
+[[merchant]]
+name = "Netflix"
+patterns = ["netflix"]
+category = "leisure_sports_hobbies"
+
+[[merchant]]
+name = "Spotify"
+patterns = ["spotify"]
+category = "leisure_sports_hobbies"
+
+[[merchant]]
+name = "Disney+"
+patterns = ["disney plus", "disneyplus"]
+category = "leisure_sports_hobbies"
+
+[[merchant]]
+name = "DAZN"
+patterns = ["dazn"]
+category = "leisure_sports_hobbies"
+
+[[merchant]]
+name = "Deezer"
+patterns = ["deezer"]
+category = "leisure_sports_hobbies"
+
+[[merchant]]
+name = "YouTube Premium"
+patterns = ["youtube premium"]
+category = "leisure_sports_hobbies"
+
+[[merchant]]
+name = "Audible"
+patterns = ["audible"]
+category = "leisure_sports_hobbies"
+
+[[merchant]]
+name = "Crunchyroll"
+patterns = ["crunchyroll"]
+category = "leisure_sports_hobbies"
+
+[[merchant]]
+name = "Paramount+"
+patterns = ["paramount plus", "paramountplus"]
+category = "leisure_sports_hobbies"
+
+[[merchant]]
+name = "Telekom"
+patterns = ["telekom", "deutsche telekom", "t mobile"]
+category = "internet_phone"
+
+[[merchant]]
+name = "Vodafone"
+patterns = ["vodafone", "vodafone kabel"]
+category = "internet_phone"
+
+[[merchant]]
+name = "1&1"
+patterns = ["1und1"]
+category = "internet_phone"
+
+[[merchant]]
+name = "Telefonica (O2)"
+patterns = ["telefonica"]
+category = "internet_phone"
+
+[[merchant]]
+name = "congstar"
+patterns = ["congstar"]
+category = "internet_phone"
+
+[[merchant]]
+name = "otelo"
+patterns = ["otelo"]
+category = "internet_phone"
+
+[[merchant]]
+name = "freenet"
+patterns = ["freenet", "mobilcom debitel"]
+category = "internet_phone"
+
+[[merchant]]
+name = "sipgate"
+patterns = ["sipgate"]
+category = "internet_phone"
+
+[[merchant]]
+name = "Kabel Deutschland"
+patterns = ["kabel deutschland", "unitymedia"]
+category = "internet_phone"
+
+[[merchant]]
+name = "Lebara"
+patterns = ["lebara", "lycamobile"]
+category = "internet_phone"
+
+# Large German brands the generated rows miss (the draft holds no row for them). Unambiguous trade.
+
+[[merchant]]
+name = "Aldi Süd"
+patterns = ["aldi sued", "aldi süd"]
+category = "groceries_drugstore"
+
+[[merchant]]
+name = "dm-drogerie markt"
+patterns = ["dm drogerie markt", "dm drogerie"]
+category = "groceries_drugstore"
+
+[[merchant]]
+name = "Shell"
+patterns = ["shell"]
+category = "fuel"
+
+[[merchant]]
+name = "Aral"
+patterns = ["aral"]
+category = "fuel"
+
+[[merchant]]
+name = "Esso"
+patterns = ["esso"]
+category = "fuel"

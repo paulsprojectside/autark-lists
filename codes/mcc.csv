@@ -1,0 +1,20 @@
+scheme,code,direction,category_key,note
+mcc,0742,any,pets,Veterinary services
+mcc,3000-3299,any,travel,Airlines
+mcc,4111,any,public_transport,Local commuter transport
+mcc,4112,any,public_transport,Passenger railways
+mcc,4121,any,public_transport,Taxis and ride services
+mcc,4511,any,travel,Airlines and air carriers
+mcc,5411,any,groceries_drugstore,Grocery stores and supermarkets
+mcc,5541,any,fuel,Service stations
+mcc,5542,any,fuel,Automated fuel dispensers
+mcc,5552,any,fuel,Electric vehicle charging
+mcc,5651,any,clothing,Family clothing stores
+mcc,5661,any,clothing,Shoe stores
+mcc,5732,any,electronics,Electronics stores
+mcc,5812,any,restaurants_cafes,Eating places and restaurants
+mcc,5813,any,restaurants_cafes,Bars and taverns
+mcc,5814,any,restaurants_cafes,Fast food restaurants
+mcc,7011,any,travel,Lodging and hotels
+mcc,7523,any,car,Parking lots and garages
+mcc,7538,any,car,Automotive service shops
