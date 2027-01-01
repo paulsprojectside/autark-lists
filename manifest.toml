@@ -1,7 +1,7 @@
 format = 2
 repository = "paulsprojectside/autark-lists"
-sequence = 13
-issued = "2026-12-31T09:52:22Z"
+sequence = 14
+issued = "2027-01-01T10:13:26Z"
 
 [[list]]
 id = "merchants"
@@ -61,27 +61,27 @@ bytes = 6852
 [[list]]
 id = "rates"
 schema = 1
-version = "2026-12-31"
+version = "2027-01-01"
 
 [[list.file]]
 path = "fx/index.csv"
-sha256 = "387cb7dcb9b3357dca63c6adaced885926862c1cc5d4d25b4a334db9f9431f03"
+sha256 = "3472427a8e93b13b472d81a7757d6b18e07e5df32511636d7fda5df89960d1da"
 bytes = 3976
 
 [[list.file]]
 path = "fx/recent.csv"
-sha256 = "911c903fe50a7871743f490162c35226b00b420f07acb416b12984a3747d6c6a"
-bytes = 20574
+sha256 = "62605a50f0863888e0024e7007333abc5b03bccbc4a0a8d16331f3c4af431839"
+bytes = 21213
 
 [[list]]
 id = "rates_history"
 schema = 1
-version = "2026-12-31"
+version = "2027-01-01"
 
 [[list.file]]
 path = "fx/ecb_rates.csv"
-sha256 = "73078ef40757e8c0a164b911bae6e3b2aedce6c23e6a67b4a22bbcc2506b2867"
-bytes = 4761451
+sha256 = "fc0cca9972e057298fc7a10dfe2ad9fbb2d8124818025a773fe9dde1b4caef29"
+bytes = 4762090
 
 [[list]]
 id = "templates"
